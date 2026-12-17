@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>翎羽丹青 · 附录素材</title>
+<title>疏川记 · 翎羽丹青 —— AIGC 作品集</title>
 <style>
-  :root{--bg:#0f1014;--panel:#171920;--line:#2a2d36;--ink:#eae6dd;--muted:#8a8f9a;--accent:#d8b98a;--paper:#f3ede1;}
+  :root{--bg:#0f1014;--panel:#171920;--line:#2a2d36;--ink:#eae6dd;--muted:#8a8f9a;--accent:#d8b98a;}
   *{box-sizing:border-box}
   body{margin:0;background:var(--bg);color:var(--ink);font-family:"Microsoft YaHei",system-ui,sans-serif;line-height:1.7}
-  header{padding:48px 24px 22px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#14161b,#0f1014)}
-  .wrap{max-width:1280px;margin:0 auto}
-  h1{font-size:28px;margin:0 0 8px;letter-spacing:4px}
+  header{padding:56px 24px 26px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#14161b,#0f1014)}
+  .wrap{max-width:1320px;margin:0 auto}
+  h1{font-size:30px;margin:0 0 10px;letter-spacing:5px;font-weight:600}
   .sub{color:var(--muted);font-size:13px;letter-spacing:1px}
-  nav{padding:18px 24px;border-bottom:1px solid var(--line);background:#12141a;position:sticky;top:0;z-index:9}
-  nav a{color:var(--accent);margin-right:26px;text-decoration:none;font-size:14px;letter-spacing:1px}
+  nav{padding:16px 24px;border-bottom:1px solid var(--line);background:#12141a;position:sticky;top:0;z-index:9}
+  nav a{color:var(--accent);margin-right:22px;text-decoration:none;font-size:14px;letter-spacing:1px}
   nav a:hover{color:#fff}
   main{padding:34px 24px 70px}
-  h2{font-size:20px;margin:0 0 6px;letter-spacing:2px}
+  h2{font-size:21px;margin:0 0 6px;letter-spacing:2px}
   .hint{color:var(--muted);font-size:12.5px;margin:0 0 22px}
   .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
   figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden}
@@ -28,29 +28,64 @@
   .vno{color:var(--accent);font-size:12px;letter-spacing:2px}
   .vtitle{font-size:15px;font-weight:700;margin:4px 0 6px}
   .vdesc{color:var(--muted);font-size:12.5px}
+  .hero{margin:0 0 34px;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+  .hero img{width:100%;display:block}
+  .lead{color:#c9c3b8;font-size:14px;max-width:900px;margin:0 0 26px}
   footer{border-top:1px solid var(--line);padding:22px 24px;color:var(--muted);font-size:12px}
-  /* 灯箱 */
   #lb{position:fixed;inset:0;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;z-index:99;cursor:zoom-out}
   #lb img{max-width:95vw;max-height:92vh;box-shadow:0 8px 40px rgba(0,0,0,.6)}
 </style>
 </head>
 <body>
 <header><div class="wrap">
-  <h1>翎羽丹青 · 附录素材</h1>
-  <div class="sub">中国珍禽工笔图鉴 · 摄影探索与程序动画</div>
+  <h1>疏川记 · 翎羽丹青</h1>
+  <div class="sub">AIGC 作品集 · 水墨 · 工笔 · 摄影 · 三维 · 视频</div>
 </div></header>
 
 <nav><div class="wrap">
-  <a href="#photos">一、摄影探索（23 张）</a>
-  <a href="#videos">二、程序动画（4 个片段）</a>
+  <a href="#shuchuan">主作品：疏川记</a>
+  <a href="#photos">鸟类摄影</a>
+  <a href="#lingyu">翎羽丹青</a>
+  <a href="#gongbi">同题工笔</a>
+  <a href="#gonggong">共工女娲</a>
+  <a href="#dayu2d">二维动画</a>
+  <a href="#videos">程序动画</a>
+  <a href="#sanxia">AI 视频</a>
 </div></nav>
 
 <main class="wrap">
 
-<h2 id="photos">一、摄影探索</h2>
-<p class="hint">定稿工笔之前，先用野生动物摄影的语言把同一批鸟做了一遍（长焦、逆光、晨雾、低机位）。点图可放大。</p>
-<div class="grid">
+<p class="lead">AIGC 创意作品集。以中国水墨的线条与留白重述大禹治水；另有工笔、摄影、三维程序动画与扩散模型视频等过程作品。</p>
 
+<h2 id="shuchuan">主作品 · 疏川记（大禹治水水墨二十帧）</h2>
+<p class="hint">水墨淡彩、线描人物，1536×1024，ComfyUI + Krea 2 Turbo，8 步采样。二十帧对应二十个叙事节点。</p>
+<div class="hero"><img src="ink/00_overview.jpg" alt="疏川记 二十帧总览"></div>
+<div class="grid">
+<figure><img src="ink/01.jpg" alt="01 洪水吞没家园" loading="lazy"><figcaption>01 · 洪水吞没家园</figcaption></figure>
+<figure><img src="ink/02.jpg" alt="02 鲧堵水失败" loading="lazy"><figcaption>02 · 鲧堵水失败</figcaption></figure>
+<figure><img src="ink/03.jpg" alt="03 禹受命" loading="lazy"><figcaption>03 · 禹受命</figcaption></figure>
+<figure><img src="ink/04.jpg" alt="04 勘察地形" loading="lazy"><figcaption>04 · 勘察地形</figcaption></figure>
+<figure><img src="ink/05.jpg" alt="05 凿龙门" loading="lazy"><figcaption>05 · 凿龙门</figcaption></figure>
+<figure><img src="ink/06.jpg" alt="06 开伊阙" loading="lazy"><figcaption>06 · 开伊阙</figcaption></figure>
+<figure><img src="ink/07.jpg" alt="07 疏九河" loading="lazy"><figcaption>07 · 疏九河</figcaption></figure>
+<figure><img src="ink/08.jpg" alt="08 民众筑堤" loading="lazy"><figcaption>08 · 民众筑堤</figcaption></figure>
+<figure><img src="ink/09.jpg" alt="09 三过家门一" loading="lazy"><figcaption>09 · 三过家门一</figcaption></figure>
+<figure><img src="ink/10.jpg" alt="10 三过家门二" loading="lazy"><figcaption>10 · 三过家门二</figcaption></figure>
+<figure><img src="ink/11.jpg" alt="11 三过家门三" loading="lazy"><figcaption>11 · 三过家门三</figcaption></figure>
+<figure><img src="ink/12.jpg" alt="12 涂山氏望夫" loading="lazy"><figcaption>12 · 涂山氏望夫</figcaption></figure>
+<figure><img src="ink/13.jpg" alt="13 洪水退去" loading="lazy"><figcaption>13 · 洪水退去</figcaption></figure>
+<figure><img src="ink/14.jpg" alt="14 九州安定" loading="lazy"><figcaption>14 · 九州安定</figcaption></figure>
+<figure><img src="ink/15.jpg" alt="15 稻田丰收" loading="lazy"><figcaption>15 · 稻田丰收</figcaption></figure>
+<figure><img src="ink/16.jpg" alt="16 百姓安居" loading="lazy"><figcaption>16 · 百姓安居</figcaption></figure>
+<figure><img src="ink/17.jpg" alt="17 万民感念" loading="lazy"><figcaption>17 · 万民感念</figcaption></figure>
+<figure><img src="ink/18.jpg" alt="18 禹铸九鼎" loading="lazy"><figcaption>18 · 禹铸九鼎</figcaption></figure>
+<figure><img src="ink/19.jpg" alt="19 受禅让位" loading="lazy"><figcaption>19 · 受禅让位</figcaption></figure>
+<figure><img src="ink/20.jpg" alt="20 尾声山河" loading="lazy"><figcaption>20 · 尾声山河</figcaption></figure>
+</div>
+
+<h2 id="photos" style="margin-top:56px">一、鸟类摄影探索（23 张）</h2>
+<p class="hint">定稿工笔之前，用野生动物摄影的语言把同一批鸟做了一遍——长焦、逆光、晨雾、低机位，每只鸟配一个动作瞬间。点图可放大。</p>
+<div class="grid">
 <figure><img src="photos/01_翠鸟_俯冲捕鱼.jpg" alt="" loading="lazy"><figcaption>01 · 翠鸟 · 俯冲捕鱼</figcaption></figure>
 <figure><img src="photos/02_丹顶鹤_雪原守望_旧版.jpg" alt="" loading="lazy"><figcaption>02 · 丹顶鹤 · 雪原守望（初版）</figcaption></figure>
 <figure><img src="photos/02_丹顶鹤_雾中对舞.jpg" alt="" loading="lazy"><figcaption>02 · 丹顶鹤 · 雾中对舞</figcaption></figure>
@@ -74,13 +109,100 @@
 <figure><img src="photos/12_仙八色鸫_林间_旧版.jpg" alt="" loading="lazy"><figcaption>12 · 仙八色鸫 · 林间（初版）</figcaption></figure>
 <figure><img src="photos/13_大鸨_草原_旧版.jpg" alt="" loading="lazy"><figcaption>13 · 大鸨 · 草原（初版）</figcaption></figure>
 <figure><img src="photos/13_大鸨_逆光剪影.jpg" alt="" loading="lazy"><figcaption>13 · 大鸨 · 逆光剪影</figcaption></figure>
-
 </div>
 
-<h2 id="videos" style="margin-top:52px">二、程序动画</h2>
-<p class="hint">AI 辅助分镜与脚本，Blender 建模与程序动画渲染。与主作品的共同点：工具只是笔，人决定上限。</p>
+<h2 id="lingyu" style="margin-top:56px">二、翎羽丹青 · 中国珍禽工笔图鉴（20 幅）</h2>
+<p class="hint">课程早期完成的一件完整作品：二十幅工笔珍禽、21 页 A4 图录。它是“图鉴”而不是“叙事”，最终让位给《疏川记》，作为过程作品保留。</p>
 <div class="grid">
+<figure><img src="lingyu/01.jpg" alt="01 红腹锦鸡" loading="lazy"><figcaption>01 · 红腹锦鸡</figcaption></figure>
+<figure><img src="lingyu/02.jpg" alt="02 丹顶鹤" loading="lazy"><figcaption>02 · 丹顶鹤</figcaption></figure>
+<figure><img src="lingyu/03.jpg" alt="03 朱鹮" loading="lazy"><figcaption>03 · 朱鹮</figcaption></figure>
+<figure><img src="lingyu/04.jpg" alt="04 绿孔雀_侧光特写" loading="lazy"><figcaption>04 · 绿孔雀_侧光特写</figcaption></figure>
+<figure><img src="lingyu/05.jpg" alt="05 白鹇" loading="lazy"><figcaption>05 · 白鹇</figcaption></figure>
+<figure><img src="lingyu/06.jpg" alt="06 黑颈鹤" loading="lazy"><figcaption>06 · 黑颈鹤</figcaption></figure>
+<figure><img src="lingyu/07.jpg" alt="07 中华秋沙鸭" loading="lazy"><figcaption>07 · 中华秋沙鸭</figcaption></figure>
+<figure><img src="lingyu/08.jpg" alt="08 东方白鹳" loading="lazy"><figcaption>08 · 东方白鹳</figcaption></figure>
+<figure><img src="lingyu/09.jpg" alt="09 黄腹角雉" loading="lazy"><figcaption>09 · 黄腹角雉</figcaption></figure>
+<figure><img src="lingyu/10.jpg" alt="10 翠鸟" loading="lazy"><figcaption>10 · 翠鸟</figcaption></figure>
+<figure><img src="lingyu/11.jpg" alt="11 麻雀_枝头" loading="lazy"><figcaption>11 · 麻雀_枝头</figcaption></figure>
+<figure><img src="lingyu/12.jpg" alt="12 仙八色鸫_红果" loading="lazy"><figcaption>12 · 仙八色鸫_红果</figcaption></figure>
+<figure><img src="lingyu/13.jpg" alt="13 大鸨" loading="lazy"><figcaption>13 · 大鸨</figcaption></figure>
+<figure><img src="lingyu/14.jpg" alt="14 白冠长尾雉" loading="lazy"><figcaption>14 · 白冠长尾雉</figcaption></figure>
+<figure><img src="lingyu/15.jpg" alt="15 绿尾虹雉" loading="lazy"><figcaption>15 · 绿尾虹雉</figcaption></figure>
+<figure><img src="lingyu/16.jpg" alt="16 鸳鸯" loading="lazy"><figcaption>16 · 鸳鸯</figcaption></figure>
+<figure><img src="lingyu/17.jpg" alt="17 红嘴蓝鹊" loading="lazy"><figcaption>17 · 红嘴蓝鹊</figcaption></figure>
+<figure><img src="lingyu/18.jpg" alt="18 黑脸琵鹭" loading="lazy"><figcaption>18 · 黑脸琵鹭</figcaption></figure>
+<figure><img src="lingyu/19.jpg" alt="19 冠鱼狗" loading="lazy"><figcaption>19 · 冠鱼狗</figcaption></figure>
+<figure><img src="lingyu/20.jpg" alt="20 白腹锦鸡" loading="lazy"><figcaption>20 · 白腹锦鸡</figcaption></figure>
+</div>
 
+<h2 id="gongbi" style="margin-top:56px">三、同题工笔版《大禹治水》（20 帧）</h2>
+<p class="hint">用同一套二十个叙事节点做的绢本设色工笔版：每场生成 3 张共 60 张，精选 20 张。最终主作品选了水墨版。</p>
+<div class="grid">
+<figure><img src="gongbi/01.jpg" alt="01 洪水吞没家园" loading="lazy"><figcaption>01 · 洪水吞没家园</figcaption></figure>
+<figure><img src="gongbi/02.jpg" alt="02 鲧堵水失败" loading="lazy"><figcaption>02 · 鲧堵水失败</figcaption></figure>
+<figure><img src="gongbi/03.jpg" alt="03 禹受命" loading="lazy"><figcaption>03 · 禹受命</figcaption></figure>
+<figure><img src="gongbi/04.jpg" alt="04 勘察地形" loading="lazy"><figcaption>04 · 勘察地形</figcaption></figure>
+<figure><img src="gongbi/05.jpg" alt="05 凿龙门" loading="lazy"><figcaption>05 · 凿龙门</figcaption></figure>
+<figure><img src="gongbi/06.jpg" alt="06 开伊阙" loading="lazy"><figcaption>06 · 开伊阙</figcaption></figure>
+<figure><img src="gongbi/07.jpg" alt="07 疏九河" loading="lazy"><figcaption>07 · 疏九河</figcaption></figure>
+<figure><img src="gongbi/08.jpg" alt="08 民众筑堤" loading="lazy"><figcaption>08 · 民众筑堤</figcaption></figure>
+<figure><img src="gongbi/09.jpg" alt="09 三过家门一" loading="lazy"><figcaption>09 · 三过家门一</figcaption></figure>
+<figure><img src="gongbi/10.jpg" alt="10 三过家门二" loading="lazy"><figcaption>10 · 三过家门二</figcaption></figure>
+<figure><img src="gongbi/11.jpg" alt="11 三过家门三" loading="lazy"><figcaption>11 · 三过家门三</figcaption></figure>
+<figure><img src="gongbi/12.jpg" alt="12 涂山氏望夫" loading="lazy"><figcaption>12 · 涂山氏望夫</figcaption></figure>
+<figure><img src="gongbi/13.jpg" alt="13 洪水退去" loading="lazy"><figcaption>13 · 洪水退去</figcaption></figure>
+<figure><img src="gongbi/14.jpg" alt="14 九州安定" loading="lazy"><figcaption>14 · 九州安定</figcaption></figure>
+<figure><img src="gongbi/15.jpg" alt="15 稻田丰收" loading="lazy"><figcaption>15 · 稻田丰收</figcaption></figure>
+<figure><img src="gongbi/16.jpg" alt="16 百姓安居" loading="lazy"><figcaption>16 · 百姓安居</figcaption></figure>
+<figure><img src="gongbi/17.jpg" alt="17 万民感念" loading="lazy"><figcaption>17 · 万民感念</figcaption></figure>
+<figure><img src="gongbi/18.jpg" alt="18 禹铸九鼎" loading="lazy"><figcaption>18 · 禹铸九鼎</figcaption></figure>
+<figure><img src="gongbi/19.jpg" alt="19 受禅让位" loading="lazy"><figcaption>19 · 受禅让位</figcaption></figure>
+<figure><img src="gongbi/20.jpg" alt="20 尾声山河" loading="lazy"><figcaption>20 · 尾声山河</figcaption></figure>
+</div>
+
+<h2 id="gonggong" style="margin-top:56px">四、共工怒触不周山 · 女娲补天（20 页）</h2>
+<p class="hint">另一组中国神话分镜，绢本工笔重彩，每页 3 个随机种子（共 60 张）中精选 20 张。</p>
+<div class="grid">
+<figure><img src="gonggong/01.jpg" alt="01 争帝" loading="lazy"><figcaption>01 · 争帝</figcaption></figure>
+<figure><img src="gonggong/02.jpg" alt="02 战败" loading="lazy"><figcaption>02 · 战败</figcaption></figure>
+<figure><img src="gonggong/03.jpg" alt="03 共工怒" loading="lazy"><figcaption>03 · 共工怒</figcaption></figure>
+<figure><img src="gonggong/04.jpg" alt="04 触山" loading="lazy"><figcaption>04 · 触山</figcaption></figure>
+<figure><img src="gonggong/05.jpg" alt="05 天柱折" loading="lazy"><figcaption>05 · 天柱折</figcaption></figure>
+<figure><img src="gonggong/06.jpg" alt="06 地维绝" loading="lazy"><figcaption>06 · 地维绝</figcaption></figure>
+<figure><img src="gonggong/07.jpg" alt="07 天倾西北" loading="lazy"><figcaption>07 · 天倾西北</figcaption></figure>
+<figure><img src="gonggong/08.jpg" alt="08 洪水滔天" loading="lazy"><figcaption>08 · 洪水滔天</figcaption></figure>
+<figure><img src="gonggong/09.jpg" alt="09 灾民" loading="lazy"><figcaption>09 · 灾民</figcaption></figure>
+<figure><img src="gonggong/10.jpg" alt="10 女娲降临" loading="lazy"><figcaption>10 · 女娲降临</figcaption></figure>
+<figure><img src="gonggong/11.jpg" alt="11 炼石" loading="lazy"><figcaption>11 · 炼石</figcaption></figure>
+<figure><img src="gonggong/12.jpg" alt="12 五色石" loading="lazy"><figcaption>12 · 五色石</figcaption></figure>
+<figure><img src="gonggong/13.jpg" alt="13 飞升" loading="lazy"><figcaption>13 · 飞升</figcaption></figure>
+<figure><img src="gonggong/14.jpg" alt="14 补天" loading="lazy"><figcaption>14 · 补天</figcaption></figure>
+<figure><img src="gonggong/15.jpg" alt="15 天合" loading="lazy"><figcaption>15 · 天合</figcaption></figure>
+<figure><img src="gonggong/16.jpg" alt="16 斩鳌" loading="lazy"><figcaption>16 · 斩鳌</figcaption></figure>
+<figure><img src="gonggong/17.jpg" alt="17 杀黑龙" loading="lazy"><figcaption>17 · 杀黑龙</figcaption></figure>
+<figure><img src="gonggong/18.jpg" alt="18 积芦灰" loading="lazy"><figcaption>18 · 积芦灰</figcaption></figure>
+<figure><img src="gonggong/19.jpg" alt="19 复位" loading="lazy"><figcaption>19 · 复位</figcaption></figure>
+<figure><img src="gonggong/20.jpg" alt="20 复苏" loading="lazy"><figcaption>20 · 复苏</figcaption></figure>
+</div>
+
+<h2 id="dayu2d" style="margin-top:56px">五、二维水墨动画《大禹治水 · 一叶出山》</h2>
+<p class="hint">3 分 06 秒 · 1920×1080（站点为 720p 转码）· 24 fps。剧本与动画制作 ChatGPT、Codex；原画 OpenAI ImageGen；红叶动画 Blender；配乐与音效 程序合成；合成剪辑 Python、FFmpeg。</p>
+<div class="grid">
+<div class="vcard" style="grid-column:1/-1">
+  <video controls preload="metadata" poster="frames/dayu2d_poster.jpg" src="videos/06_dayu2d.mp4"></video>
+  <div class="vmeta">
+    <div class="vno">05 · 03:06</div>
+    <div class="vtitle">大禹治水 · 一叶出山</div>
+    <div class="vdesc">从鲧筑堤到禹开东沟：一片卡在石缝里的红叶，带出了“堵不如疏”的选择。全片分上篇「问水」、下篇「归家」。</div>
+  </div>
+</div>
+</div>
+
+<h2 id="videos" style="margin-top:56px">六、程序动画（Blender，4 个片段）</h2>
+<p class="hint">AI 辅助分镜与脚本，Blender 建模与程序动画渲染。与主作品的共同点：工具只是笔，人决定上限。</p>
+
+<div class="grid">
 <div class="vcard">
   <video controls preload="metadata" poster="frames/traffic_1.png" src="videos/01_交通大脑.mp4"></video>
   <div class="vmeta">
@@ -113,11 +235,28 @@
     <div class="vdesc">以十二面体构型的金属纳米酶为对象，在深蓝水下光效中演示分子吸附与催化循环。</div>
   </div>
 </div>
-
 </div>
+
+
+<h2 id="sanxia" style="margin-top:56px">七、AI 视频《一树繁花，千年一梦》</h2>
+<p class="hint">以重庆三峡库区移民为题材的扩散模型视频，5 分 28 秒、1080p、30 fps；以“背篓老人”为原型，串起江畔古镇、旧宅、种树与库区新城。</p>
+<div class="grid">
+<div class="vcard" style="grid-column:1/-1">
+  <video controls preload="metadata" poster="frames/sanxia_1.jpg" src="videos/05_sanxia.mp4"></video>
+  <div class="vmeta">
+    <div class="vno">06 · 05:28</div>
+    <div class="vtitle">一树繁花，千年一梦</div>
+    <div class="vdesc">扩散模型生成画面段落，按分镜剪辑、配乐、加字幕。完整版 720p（1080p 原片见作品文件）。</div>
+  </div>
+</div>
+</div>
+
 </main>
 
-<footer><div class="wrap">翎羽丹青 · 中国珍禽工笔图鉴 —— AIGC 创意作品实践 · 附录<br>摄影 23 张 · 程序动画 4 个片段 · 2026</div></footer>
+<footer><div class="wrap">
+  AIGC 作品集 · 2026<br>
+  图像：ComfyUI 0.47.0 + Krea 2 Turbo / 三维：Blender / 视频：扩散模型 · 作品均为个人创作
+</div></footer>
 
 <div id="lb"><img src="" alt=""></div>
 <script>
